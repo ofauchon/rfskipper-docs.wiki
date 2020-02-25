@@ -16,16 +16,15 @@ Here are the main steps of installation process:
 #
 $ mkdir ~/my_workspace
 $ cd ~/my_workspace
-$ git clone https://github.com/ofauchon/rfskipper.git
+$ git clone --recurse https://github.com/ofauchon/rfskipper.git
+(Note the --recurse, that will force download the libopencm3 submodule)
 $ cd rfskipper
 ``` 
 
 # Build libopencm3
 
 ```
-$ cd ~/my_workspace/rfskipper
-$ git submodule update (This will download libopencm3 submodule)
-$ cd libopencm3
+$ cd ~/my_workspace/rfskipper/libopencm3
 $ make 
 $ (You can also build libopencm3 for a specific platform eg: make stm32/f1)
 
