@@ -39,6 +39,8 @@ At this point, RFSkipper sources and libopencm3 should be ready
 
 Start  STM32 Workbench
 
+
+
 Choose Open Project from File System...
 
 
