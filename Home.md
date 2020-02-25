@@ -7,7 +7,7 @@
 
 ## Tutorials
 
-* [Set up Linux/Windows STM Workbench developpement environement](https://github.com/RIOT-OS/Tutorials/DevWithStmWorkbench)
-* [Set up Visual Code developpement environement](https://github.com/RIOT-OS/Tutorials/DevWithVisualCode)
-* [Coding conventions](https://github.com/RIOT-OS/Tutorials/CodingConv)
+* [Set up Linux/Windows STM Workbench developpement environement](https://github.com/ofauchon/rfskipper-docs/wiki/Tutorials/DevWithStmWorkbench)
+* [Set up Visual Code developpement environement](https://github.com/ofauchon/rfskipper-docs/wiki/Tutorials/DevWithVisualCode)
+* [Coding conventions](https://github.com/ofauchon/rfskipper-docs/wiki/CodingConventions)
 
