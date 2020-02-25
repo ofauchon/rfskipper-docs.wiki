@@ -26,13 +26,12 @@ $ cd rfskipper
 $ cd ~/my_workspace/rfskipper
 $ git submodule update (This will download libopencm3 submodule)
 $ cd libopencm3
-$ Build libopencm3 or only libopencm3 for stm32/f1 ... that is enough for RFSkipper
 $ make 
 $ (You can also build libopencm3 for a specific platform eg: make stm32/f1)
 
 ```
 
-At this point, RFSkipper sources and libopencm3 should be ready
+At this point, both RFSkipper sources and libopencm3 should be ready
 
 
 # Open RFSkipper project with STM32 Workbench
