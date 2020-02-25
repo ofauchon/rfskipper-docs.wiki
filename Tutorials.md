@@ -1,6 +1,5 @@
-You'll find here instruction for preparing your Windows or Linux STM32 Workbench developpement environnement/ 
 
-Here are the main steps of the above procedure
+Here are the main steps of installation process:
 
 * Install STM32 Workbench (Go to [openstm32.org](https://www.openstm32.org/HomePage) for instruction)
 * Clone RFSkipper repository
@@ -37,22 +36,12 @@ At this point, RFSkipper sources and libopencm3 should be ready
 
 # Open project with STM32 Workbench
 
-Start  STM32 Workbench
+* Start  STM32 Workbench
+* Go to "Open Project from File System"
+* Choose "Import source" and set point to your rfskipper copy (eg: ~/my_workspace/rfskipper) and validate
+* Build All, and verify on the console the firmware is build properly : 
 
 
+# Flashing to the device
 
-Choose Open Project from File System...
-
-
-Select Import source and set the path to your  rfskipper copy  (~/my_workspace/rfskipper)Select Finish
-
-Build All, and verify on the console the firmware is build properly : 
-
-
- 
-Flashing : 
-<TODO>
-
-Before you request a pull : 
-
-End of lines should be Unix (LF)
+<Work in progress>
