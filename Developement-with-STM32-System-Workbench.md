@@ -37,8 +37,8 @@ At this point, both RFSkipper sources and libopencm3 should be ready
 # Open RFSkipper project with STM32 Workbench
 
 * Start  STM32 Workbench
-* Go to "Open Project from File System"
-* Choose "Import source" and set point to your rfskipper copy (eg: ~/my_workspace/rfskipper) and validate
+* Go to "File" / "Open Project from File System"
+* Choose "Import source" and set point to your rfskipper copy (eg: ~/my_workspace/rfskipper) and "Finish"
 * Build All, and verify on the console the firmware is build properly : 
 
 
