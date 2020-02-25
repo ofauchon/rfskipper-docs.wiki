@@ -7,4 +7,4 @@
 
 # Assembly
 
-[[/img/path/to/image.ext|ALT TEXT]]
+[[/resources/STM32Link.fzz|Fritzing RFSkipper circuit]]
