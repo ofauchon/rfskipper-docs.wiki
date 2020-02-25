@@ -7,3 +7,4 @@
 
 # Assembly
 
+[[/img/path/to/image.ext|ALT TEXT]]
