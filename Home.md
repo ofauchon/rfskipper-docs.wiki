@@ -4,4 +4,10 @@
 * [Introduction to RFSkipper](https://github.com/ofauchon/rfskipper-docs/wiki/Introduction)
 * [Contributing to RFSkipper](https://github.com/ofauchon/rfskipper/blob/master/CONTRIBUTING.md)
 * [Roadmap](https://github.com/ofauchon/rfskipper-docs/wiki/Roadmap)
-* [Initial Setup and Tutorials](https://github.com/RIOT-OS/Tutorials)
+
+## Tutorials
+
+* [Set up Linux/Windows STM Workbench developpement environement](https://github.com/RIOT-OS/Tutorials/DevWithStmWorkbench)
+* [Set up Visual Code developpement environement](https://github.com/RIOT-OS/Tutorials/DevWithVisualCode)
+* [Coding conventions](https://github.com/RIOT-OS/Tutorials/CodingConv)
+
