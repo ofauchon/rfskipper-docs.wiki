@@ -2,6 +2,7 @@
 ## Start with RFSkipper
 
 * [Introduction to RFSkipper](https://github.com/ofauchon/rfskipper-docs/wiki/Introduction)
+* [Build your device](https://github.com/ofauchon/rfskipper-docs/wiki/Build-your-device)
 * [Contributing to RFSkipper](https://github.com/ofauchon/rfskipper/blob/master/CONTRIBUTING.md)
 * [Roadmap](https://github.com/ofauchon/rfskipper-docs/wiki/Roadmap)
 
