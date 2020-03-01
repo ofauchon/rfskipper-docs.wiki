@@ -5,8 +5,7 @@
   * Bit Rate : 4800
   * 1 byte of sync (value  0x9C) 
   * Manchester encoding
-  * 
-```
+  * CRC ON
 
 # Payload
 ```
