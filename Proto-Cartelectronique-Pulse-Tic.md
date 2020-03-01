@@ -10,9 +10,9 @@
 # Payload
 ```
 struct {
-BYTE packetlength;
-BYTE packettype;
-BYTE subtype;
+BYTE packetlength; //0x15
+BYTE packettype;   //0x60
+BYTE subtype;      //0x01
 BYTE seqnbr;
 BYTE id1;
 BYTE id2;
