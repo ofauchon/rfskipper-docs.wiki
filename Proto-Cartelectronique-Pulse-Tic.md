@@ -1,5 +1,9 @@
+/!\ Work in progress /!\
 
 # Modulation
+
+![Cartelectronic Tic Pulses](https://github.com/ofauchon/rfskipper-docs/blob/master/Cartelectronique_tic_pulses.png?raw=true)
+
 
   * Modulation : OOK
   * Bit Rate : 4800
