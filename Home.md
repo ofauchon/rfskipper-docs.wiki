@@ -12,7 +12,10 @@
 * [Set up Visual Code developpement environement](https://github.com/ofauchon/rfskipper-docs/wiki/Tutorials/Developement-with-Visual-Code)
 * Coding conventions
 
-## Protocols
+## Supported Protocols
 
-* [Protocole Cartelectronique Pulse Tic](https://github.com/ofauchon/rfskipper-docs/wiki/Proto-Cartelectronique-Pulse-Tic)
+* [Cartelectronique Pulse Tic](https://github.com/ofauchon/rfskipper-docs/wiki/Proto-Cartelectronique-Pulse-Tic)
+* [NewKaku](https://github.com/ofauchon/rfskipper-docs/wiki/Proto-NewKaku)
+* [Oregon Scientific](https://github.com/ofauchon/rfskipper-docs/wiki/Proto-Oregon)
+
 
