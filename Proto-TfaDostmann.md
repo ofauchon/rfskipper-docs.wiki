@@ -9,14 +9,7 @@ rtl-433 Trace :
 Rfskipper debug trace: 
 
 ```
----  2: /dev/ttyACM1         'Black Magic Probe (STLINK), (Firmware v1.6.1-443-g164eb43) - Black Magic UART Port'
----  3: /dev/ttyACM2         'Goodix Fingerprint Device'
---- Enter port index or full name: 2
---- Miniterm on /dev/ttyACM1  57600,8,N,1 ---
---- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
-20;00;Nodo RadioFrequencyLink - RFLink Gateway V1.1 - R45;
-20;01;DEBUG;RFM69 calibrated RSSI=-97
-20;
+
 20;02;RFDEBUG=ON;
 20;03;DEBUG;Pulses=75;Pulses(uSec)=460,3840,490,1990,500,1960,490,4010,470,3910,490,1970,490,3840,490,4010,460,3870,460,1950,490,1990,490,2040,470,1970,490,1970,490,3840,490,2040,490,1970,490,1990,490,1970,490,1970,470,3910,490,3840,490,3830,490,3940,460,3840,470,3860,470,3860,460,2020,490,1950,490,1960,500,1890,490,2040,490,1970,490,1950,460,1950,490,2020,480,1030,610;
 20;04;DEBUG;Pulses=33;Pulses(uSec)=460,3920,480,3840,490,3910,470,3910,490,3840,490,3840,460,2050,460,1950,490,1940,470,1940,500,2060,470,1940,490,2000,490,1890,470,2070,450,1010,590;
